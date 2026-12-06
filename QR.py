@@ -183,7 +183,7 @@ class QRGeneratorApp:
     def __init__(self, root):
         self.root = root
         self.root.title(APP_TITLE)
-        self.root.geometry(WINDOW_SIZE)
+        self.root.state("zoomed")
         self.root.resizable(False, False)
         self.root.configure(bg=PAGE_BG)
 
