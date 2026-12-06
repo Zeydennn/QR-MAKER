@@ -1,4 +1,4 @@
-# QR Generator
+# QR Maker
 Program Python dengan tampilan GUI untuk membuat kode QR dari teks atau tautan. Cukup ketik teks atau tempel tautan, lalu kode QR langsung dibuat dan bisa dipindai dengan kamera ponsel. Proyek ini dikembangkan bertahap, dimulai dari fitur dasar lalu ditambah fitur lain di setiap commit.
 
 ## Fitur
